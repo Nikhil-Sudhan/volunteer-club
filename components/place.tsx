@@ -64,7 +64,7 @@ export function PlacePicker({ label, value, onChange, hint, error, variant = "fi
           }
         />
         {open && (
-          <ul id={`${id}-list`} role="listbox" aria-label={label} className="absolute inset-x-0 top-full z-30 mt-2 min-w-64 overflow-hidden rounded-2xl bg-paper py-1.5 shadow-[0_18px_40px_-12px_rgb(29_21_55/0.4)] ring-1 ring-line">
+          <ul id={`${id}-list`} role="listbox" aria-label={label} className="absolute inset-x-0 top-full z-30 mt-2 min-w-64 overflow-hidden rounded-2xl bg-paper py-1.5 text-left shadow-[0_18px_40px_-12px_rgb(29_21_55/0.4)] ring-1 ring-line">
             {found.length === 0 && <li className="px-4 py-2.5 text-muted">{t("noMatch")}</li>}
             {found.map((p, i) => (
               <li
@@ -108,10 +108,10 @@ export function LocationControl() {
       </button>
     );
   return (
-    <div className="pop max-w-xl rounded-3xl bg-brand-soft p-4 [--pop:4px] sm:p-5">
-      <p className="flex items-center gap-2 text-lg font-bold text-ink"><Pin />{t("ask")}</p>
+    <div className="pop max-w-xl rounded-3xl bg-brand-soft p-4 text-center [--pop:4px] sm:p-5">
+      <p className="flex items-center justify-center gap-2 text-lg font-bold text-ink"><Pin />{t("ask")}</p>
       <p className="mt-0.5 text-sm text-muted">{t("why")}</p>
-      <div className="mt-3 flex flex-wrap items-center gap-2.5">
+      <div className="mt-3 flex flex-wrap items-center justify-center gap-2.5">
         <button type="button" onClick={gps} disabled={busy} className="pop pop-lift rounded-full bg-brand px-4 py-2 font-bold text-ink [--pop:3px] disabled:opacity-70">{t(busy ? "locating" : "useGps")}</button>
         <PlacePicker
           variant="pill" label={t("city")} placeholder={t("city")} value={null}
