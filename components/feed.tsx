@@ -8,7 +8,7 @@ import { findPlace, sortByNearest, type LatLng } from "@/lib/places";
 import type { Highlight, JoinStatus, Post } from "@/lib/types";
 import { useMyPlace, useProblem } from "./hooks";
 import { toast } from "./toaster";
-import { cardClass, HostLine, PostImage, Progress } from "./ui";
+import { cardClass, DemoTag, HostLine, PostImage, Progress } from "./ui";
 
 export const whereIs = (p: Post): LatLng | undefined => (p.lat !== undefined && p.lng !== undefined ? { lat: p.lat, lng: p.lng } : undefined);
 
@@ -107,6 +107,7 @@ export function HighlightsStrip({ highlights }: { highlights: Highlight[] }) {
       <li key={`${copy ? "copy" : "item"}-${h.slug}`} className={copy ? "loop-copy" : ""} aria-hidden={copy || undefined} inert={copy}>
         <Link href={routes.highlight(h.slug)} className="chip-3d flex items-center gap-2.5 rounded-full border-2 border-ink bg-paper px-4 py-1.5 whitespace-nowrap text-ink">
           <span aria-hidden="true">{causes[h.cause].emoji}</span>
+          {h.demo && <DemoTag />}
           {t("item", { host: h.host.handle, line: h.line, city: h.city })}
         </Link>
       </li>

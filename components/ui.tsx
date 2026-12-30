@@ -93,7 +93,21 @@ export function VerifiedBadge({ kind }: { kind: ProfileKind }) {
   );
 }
 
-type Pictured = { cause: Cause; causeOther?: string; image?: string; imageAlt?: string; photo?: string };
+/** Marks the made-up samples, so nobody takes them for real people or events. */
+export function DemoTag({ className = "" }: { className?: string }) {
+  const t = useTranslations("demo");
+  return <span title={t("title")} className={`inline-block shrink-0 rounded-full bg-ink px-2.5 py-1 text-xs leading-4 font-bold text-paper ${className}`}>{t("tag")}</span>;
+}
+export function DemoNote({ kind, className = "" }: { kind: "event" | "profile" | "highlight"; className?: string }) {
+  const t = useTranslations("demo");
+  return (
+    <p role="note" className={`flex items-center gap-3 rounded-2xl border-2 border-dashed border-ink bg-brand-soft px-4 py-3 font-semibold text-ink ${className}`}>
+      <DemoTag />{t(kind)}
+    </p>
+  );
+}
+
+type Pictured = { demo?: boolean;  cause: Cause; causeOther?: string; image?: string; imageAlt?: string; photo?: string };
 export function PostImage({ post, crop = "4x5", sizes, className, priority = false }: { post: Pictured; crop?: "4x5" | "3x2"; sizes: string; className: string; priority?: boolean }) {
   const t = useTranslations("causes");
   const { emoji, color } = causes[post.cause];
@@ -117,6 +131,7 @@ export function PostImage({ post, crop = "4x5", sizes, className, priority = fal
           {post.causeOther || t(post.cause)}
         </span>
       </span>
+      {post.demo && <DemoTag className="absolute top-3 right-3" />}
     </div>
   );
 }
@@ -194,6 +209,7 @@ export function ProfileChip({ profile }: { profile: Profile }) {
           @{profile.handle}, {profile.profession ?? t(`kind.${profile.kind}`)}
         </span>
       </span>
+      {profile.demo && <DemoTag className="ml-auto" />}
     </Link>
   );
 }

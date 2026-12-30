@@ -62,12 +62,12 @@ export function SiteHeader({ me }: { me: { handle: string; unseen: number } | nu
     );
   return (
     <header className="site-header sticky top-0 z-40 backdrop-blur-md">
-      <Container className="flex items-center justify-between gap-4 py-3">
-        <Link href={routes.home} aria-label={brand("home")} className="group flex shrink-0 items-center gap-2.5">
-          <Logo className="size-10 text-brand transition-transform duration-500 group-hover:-rotate-6" />
+      <Container className="flex items-center justify-between gap-2 py-3 sm:gap-4">
+        <Link href={routes.home} aria-label={brand("home")} className="group flex min-w-0 items-center gap-2 sm:shrink-0 sm:gap-2.5">
+          <Logo className="size-9 shrink-0 text-brand max-[359px]:size-7 sm:size-10 transition-transform duration-500 group-hover:-rotate-6" />
           <span className="flex flex-col">
-            <span className="text-xl heading leading-none text-ink sm:text-[1.4rem]">{brand("name")}</span>
-            <span className="mt-0.5 text-[0.7rem] tracking-wide text-muted">{brand("by")}</span>
+            <span className="text-lg heading leading-none whitespace-nowrap text-ink max-[359px]:text-[0.9rem] sm:text-[1.4rem]">{brand("name")}</span>
+            <span className="mt-0.5 text-[0.7rem] tracking-wide whitespace-nowrap text-muted max-[359px]:text-[0.6rem]">{brand("by")}</span>
           </span>
         </Link>
         <nav aria-label={t("label")} className="hidden lg:block">
@@ -98,7 +98,8 @@ export function SiteHeader({ me }: { me: { handle: string; unseen: number } | nu
             </>
           )}
         </div>
-        <button type="button" className="rounded-full p-2 text-ink hover:bg-mist lg:hidden" aria-expanded={open} aria-controls={menuId} onClick={() => setOpenOn(open ? null : path)}>
+        {!me && <ButtonLink href={routes.signIn} look="outline" className="ml-auto shrink-0 px-3 py-2 text-sm max-[359px]:px-2.5 whitespace-nowrap sm:px-5 sm:text-base lg:hidden">{t("signIn")}</ButtonLink>}
+        <button type="button" className="-mr-2 shrink-0 rounded-full p-2 text-ink hover:bg-mist lg:hidden" aria-expanded={open} aria-controls={menuId} onClick={() => setOpenOn(open ? null : path)}>
           <span className="sr-only">{t(open ? "closeMenu" : "openMenu")}</span>
           <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
             <path d={open ? "M6 6l12 12M18 6L6 18" : "M4 8h16M4 16h16"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" />

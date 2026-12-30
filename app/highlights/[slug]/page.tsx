@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
-import { Avatar, Container, popButton, PostImage, VerifiedBadge } from "@/components/ui";
+import { Avatar, Container, DemoNote, popButton, PostImage, VerifiedBadge } from "@/components/ui";
 import { causes, routes } from "@/lib/constants";
 import { getHighlight } from "@/lib/queries";
 
@@ -23,6 +23,7 @@ export default async function Page({ params }: Props) {
     <Container className="pt-4 pb-24 sm:pb-32">
       <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-start lg:gap-14">
         <div className="min-w-0">
+          {h.demo && <DemoNote kind="highlight" className="mb-6" />}
           <div className="flex flex-wrap items-center gap-2.5 text-sm font-semibold">
             <span className="rounded-full border-2 border-ink bg-brand-field px-3 py-1 text-ink">{h.hoursAgo < 48 ? t("ago", { hours: h.hoursAgo }) : `Wrapped up ${days} days ago`}</span>
             <span className="rounded-full bg-mist px-3 py-1 text-ink"><span aria-hidden="true">{emoji} </span>{cause(h.cause)}</span>

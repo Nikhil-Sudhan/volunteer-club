@@ -35,7 +35,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
           <a className="sr-only z-50 rounded-full bg-ink px-4 py-2 text-paper focus:not-sr-only focus:fixed focus:top-3 focus:left-3" href="#main">{t("nav.skip")}</a>
           <SiteHeader me={v && { handle: v.handle, unseen: v.unseen }} />
           <BackButton />
-          <main className="flex-1" id="main">{children}</main>
+          <main className="flex-1 overflow-x-clip" id="main">{children}</main>
           <Footer signedIn={!!v} t={t} />
           <Toaster />
         </NextIntlClientProvider>

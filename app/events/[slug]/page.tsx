@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { CheckIn, Comments, EventActions, Report } from "@/components/event";
-import { Avatar, ButtonLink, Container, PostImage, Progress, VerifiedBadge } from "@/components/ui";
+import { Avatar, ButtonLink, Container, DemoNote, PostImage, Progress, VerifiedBadge } from "@/components/ui";
 import { getViewer } from "@/lib/auth";
 import { causes, routes } from "@/lib/constants";
 import { canRun, commentsOn, getPost, lastCheckIn } from "@/lib/queries";
@@ -41,6 +41,7 @@ export default async function Page({ params }: Props) {
       <div className="mt-3 grid gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-x-14">
         <div className="min-w-0 lg:col-start-1">
           <PostImage post={p} crop="3x2" sizes="(min-width: 1024px) 720px, 92vw" className="aspect-[16/9] sm:rounded-[1.75rem]" priority />
+          {p.demo && <DemoNote kind="event" className="mt-6" />}
           <ul className="mt-6 flex flex-wrap items-center gap-2 text-sm font-semibold text-ink">
             <li className="rounded-full bg-mist px-3 py-1">{opp(`kind.${p.kind}`)}</li>
             <li className="rounded-full bg-mist px-3 py-1">{opp(`mode.${p.mode}`)}</li>

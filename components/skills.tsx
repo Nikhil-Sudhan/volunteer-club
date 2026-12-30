@@ -8,7 +8,7 @@ import type { Post, Session } from "@/lib/types";
 import { inputClass, PillTabs } from "./fields";
 import { useProblem, offline } from "./hooks";
 import { toast } from "./toaster";
-import { Avatar, ButtonLink, buttonClass, cardClass, EmptyBox, PostCard, VerifiedBadge } from "./ui";
+import { Avatar, ButtonLink, buttonClass, cardClass, EmptyBox, PostCard, DemoTag, VerifiedBadge } from "./ui";
 
 export function SkillsHub({ sessions, calls, start, pro }: { sessions: Session[]; calls: Post[]; start: { tab?: string; field?: string }; pro: boolean }) {
   const t = useTranslations("skills");
@@ -87,6 +87,7 @@ function SessionCard({ session: s }: { session: Session }) {
     <article className={`${cardClass} flex h-full flex-col p-5`}>
       <div className="flex items-center justify-between gap-2">
         <span className="rounded-full bg-skill-soft px-3 py-1 text-sm font-semibold text-skill"><span aria-hidden="true">{skillFields[s.field]} </span>{fieldName(`${s.field}.name`)}</span>
+        {s.demo && <DemoTag />}
       </div>
       <h3 className="mt-4 text-2xl heading text-ink">{s.title}</h3>
       <Link href={routes.profile(s.pro.handle)} className="mt-3 flex items-center gap-2.5 self-start rounded-full pr-3 transition-colors hover:bg-mist">

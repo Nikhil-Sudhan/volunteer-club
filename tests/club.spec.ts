@@ -385,7 +385,7 @@ test("organisations: team, crew and calling off", async ({ browser }) => {
   await expect(fan.getByRole("button", { name: /You're in/ })).toBeVisible();
   await mate.goto("/me?tab=hosting");
   await mate.getByRole("link", { name: `Seed drive ${run}` }).click();
-  await expect(mate.getByText("Farid")).toBeVisible();
+  await expect(mate.getByText("Farid", { exact: true })).toBeVisible();
   await act(mate, "Call this off");
   await act(mate, "Yes, call it off");
   await expect(mate.getByText("Called off", { exact: true })).toBeVisible();
@@ -432,4 +432,38 @@ test("a lost connection says so, and trying again works", async ({ browser }) =>
   await p.context().setOffline(false);
   await act(p, "Post");
   await expect(p.getByRole("listitem").getByText(`Is parking free? ${run}`)).toBeVisible();
+});
+
+test("samples say they are demos, and real ones don't", async ({ browser }) => {
+  const p = await person(browser);
+  await p.goto("/events/blood-donation-camp-pune");
+  await expect(p.getByRole("note")).toContainText("This event isn't real.");
+  await p.goto("/@bloodline.pune");
+  await expect(p.getByRole("note")).toContainText("This isn't a real person or organisation.");
+  await p.goto("/highlights/blood-camp-kothrud");
+  await expect(p.getByRole("note")).toContainText("This didn't really happen.");
+  await p.goto("/explore?q=blood");
+  await expect(p.getByRole("article").filter({ hasText: "Blood donation camp" }).getByText("Demo", { exact: true })).toBeVisible();
+  const h = await join(p, "real");
+  await p.goto(`/@${h}`);
+  await expect(p.getByRole("heading", { level: 1 })).toBeVisible();
+  await expect(p.getByRole("note")).toHaveCount(0);
+});
+
+test("the headline keeps its lines, and signing in is one tap away", async ({ browser }) => {
+  for (const width of [320, 390, 768, 1024, 1440]) {
+    const p = await (await browser.newContext({ viewport: { width, height: 800 }, reducedMotion: "no-preference" })).newPage();
+    await p.addInitScript(() => {
+      const seen = ((window as any).lines = new Set<number>());
+      const look = () => { const h = document.querySelector("h1"); if (h) seen.add(h.offsetHeight); requestAnimationFrame(look); };
+      look();
+    });
+    await p.goto("/");
+    await expect(p.getByRole("banner").getByRole("link", { name: "Sign in" })).toBeInViewport({ ratio: 1 });
+    const name = await p.getByRole("banner").getByText("by ISHER FOUNDATION").boundingBox(), button = await p.getByRole("banner").getByRole("link", { name: "Sign in" }).boundingBox();
+    expect(name!.x + name!.width, `logo clears the button at ${width}px`).toBeLessThan(button!.x);
+    await p.waitForTimeout(1800);
+    expect(await p.evaluate(() => (window as any).lines.size), `headline at ${width}px`).toBe(1);
+    await p.context().close();
+  }
 });

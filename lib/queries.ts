@@ -20,7 +20,7 @@ function toPost(r: any): Post {
     host: { handle: r.h_handle, name: r.h_name, kind: r.h_kind, verified: r.h_verified },
     place: r.place, city: opt(r.city), country: opt(r.country), lat: opt(r.lat), lng: opt(r.lng), area: opt(r.area),
     when: r.when_text, duration: r.duration, going: r.going, needed: r.needed, max: r.max, age: r.age, approval: r.approval,
-    image: opt(r.image), imageAlt: opt(r.image_alt), photo: file(r.photo_id), comments: r.n_comments, status: r.status, mine: opt(r.mine),
+    image: opt(r.image), imageAlt: opt(r.image_alt), photo: file(r.photo_id), comments: r.n_comments, status: r.status, mine: opt(r.mine), demo: r.sample,
   };
 }
 
@@ -65,9 +65,9 @@ export async function commentsOn(slug: string, viewer: string | null): Promise<C
   ).map((r) => ({ id: r.id, handle: r.handle, text: r.body, fromHost: r.from_host, mine: r.mine }));
 }
 
-const PROFILE = `u.id, u.handle, u.name, u.kind, u.verified, u.city, u.bio, u.causes, u.field, u.profession`;
+const PROFILE = `u.id, u.handle, u.name, u.kind, u.verified, u.city, u.bio, u.causes, u.field, u.profession, u.sample`;
 const toProfile = (r: any): Profile => ({
-  handle: r.handle, name: r.name, kind: r.kind, verified: r.verified, city: r.city, bio: r.bio, causes: r.causes, field: opt(r.field), profession: opt(r.profession),
+  handle: r.handle, name: r.name, kind: r.kind, verified: r.verified, city: r.city, bio: r.bio, causes: r.causes, field: opt(r.field), profession: opt(r.profession), demo: r.sample,
 });
 /** People under 18 have a profile to share, but don't turn up in search. */
 const ADULT = `(u.dob is null or u.dob <= now() - interval '18 years')`;
@@ -132,7 +132,7 @@ const SESSION = `select g.*, u.handle, u.name, u.profession,
   from guidance g join users u on u.id = g.pro_id`;
 const toSession = (r: any): Session => ({
   slug: r.slug, title: r.title, field: r.field, when: r.when_text, length: r.length, slots: r.slots, slotsLeft: Math.max(0, r.slots_left),
-  languages: r.languages, pro: { handle: r.handle, name: r.name, profession: r.profession ?? "" }, mine: opt(r.mine),
+  languages: r.languages, pro: { handle: r.handle, name: r.name, profession: r.profession ?? "" }, mine: opt(r.mine), demo: r.sample,
 });
 export async function openSessions(viewer: string | null) {
   return (await q(`${SESSION} where g.status = 'open' order by g.sample, g.created_at desc limit 200`, [viewer])).map(toSession);
@@ -141,12 +141,12 @@ export async function sessionsBy(proId: string, viewer: string | null) {
   return (await q(`${SESSION} where g.status = 'open' and g.pro_id = $2 order by g.created_at desc`, [viewer, proId])).map(toSession);
 }
 
-const HIGHLIGHT = `select h.*, u.handle as h_handle, u.name as h_name, u.kind as h_kind, u.verified as h_verified,
+const HIGHLIGHT = `select h.*, u.sample, u.handle as h_handle, u.name as h_name, u.kind as h_kind, u.verified as h_verified,
     coalesce(h.sample_hours_ago, greatest(1, ceil(extract(epoch from now() - h.wrapped_at) / 3600)))::int as hours_ago
   from highlights h join users u on u.id = h.host_id`;
 const toHighlight = (r: any): Highlight => ({
   slug: r.slug, line: r.line, title: r.title, summary: r.summary, achievements: r.achievements, cause: r.cause as Cause, city: r.city,
-  hoursAgo: r.hours_ago, showedUp: r.showed_up, hoursGiven: r.hours_given, image: opt(r.image), photo: file(r.photo_id),
+  hoursAgo: r.hours_ago, showedUp: r.showed_up, hoursGiven: r.hours_given, image: opt(r.image), photo: file(r.photo_id), demo: r.sample,
   host: { handle: r.h_handle, name: r.h_name, kind: r.h_kind, verified: r.h_verified },
 });
 export async function freshHighlights() {

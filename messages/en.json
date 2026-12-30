@@ -494,6 +494,13 @@
       "who": "Any other profession or skill"
     }
   },
+  "demo": {
+    "tag": "Demo",
+    "title": "A made-up sample that shows how the club works",
+    "event": "This event isn't real. It's a sample, so please don't turn up. You can still try the buttons.",
+    "profile": "This isn't a real person or organisation. It's a sample that shows what a profile looks like.",
+    "highlight": "This didn't really happen. It's a sample that shows what a finished event looks like."
+  },
   "opp": {
     "going": "{going} going",
     "spotsLeft": "{left, plural, =0 {Full} one {# spot left} other {# spots left}}",

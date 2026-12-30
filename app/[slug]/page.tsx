@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { CrewButton } from "@/components/crew-button";
-import { Avatar, ButtonLink, Container, PostCard, VerifiedBadge } from "@/components/ui";
+import { Avatar, ButtonLink, Container, PostCard, DemoNote, VerifiedBadge } from "@/components/ui";
 import { getViewer } from "@/lib/auth";
 import { causes, routes, skillFields } from "@/lib/constants";
 import { certificatesOf, getProfile, postsBy, sessionsBy, showedUpFor, thanksFor } from "@/lib/queries";
@@ -89,6 +89,7 @@ async function ProfilePage({ handle }: { handle: string }) {
         </Container>
       </div>
       <Container className="pt-10 pb-24 sm:pb-32">
+        {p.demo && <DemoNote kind="profile" className="mb-10" />}
         <div className="grid gap-10 lg:grid-cols-[1fr_1.6fr] lg:gap-14">
           <div>
             {p.bio && <p className="mb-7 text-xl text-ink">{p.bio}</p>}

@@ -37,6 +37,8 @@ export type Post = {
   comments: number;
   status: "live" | "cancelled" | "wrapped" | "hidden";
   mine?: JoinStatus;
+  /** One of the made-up samples, labelled "Demo". */
+  demo?: boolean;
 };
 
 export type Profile = {
@@ -49,6 +51,7 @@ export type Profile = {
   causes: Cause[];
   field?: SkillField;
   profession?: string;
+  demo?: boolean;
 };
 
 export type Session = {
@@ -62,6 +65,7 @@ export type Session = {
   languages: string[];
   pro: { handle: string; name: string; profession: string };
   mine?: "requested" | "confirmed" | "declined" | "done";
+  demo?: boolean;
 };
 
 export type Highlight = {
@@ -78,6 +82,7 @@ export type Highlight = {
   image?: string;
   photo?: string;
   host: Host;
+  demo?: boolean;
 };
 
 export type Comment = { id: string; handle: string; text: string; fromHost: boolean; mine: boolean };
