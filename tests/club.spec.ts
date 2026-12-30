@@ -467,3 +467,27 @@ test("the headline keeps its lines, and signing in is one tap away", async ({ br
     await p.context().close();
   }
 });
+
+test("joining with Google: details, no code, and the account is saved", async ({ browser }) => {
+  const p = await person(browser);
+  const h = `gita.${run}`, email = `${h}@example.com`, id = `google-${run}`;
+  // What the app stores once Google has confirmed who someone is.
+  await sql(`insert into pending (id, purpose, email, payload, expires_at) values ('${id}', 'google', '${email}', '{"uid":"uid-${run}","email":"${email}","name":"Gita Rao"}'::jsonb, now() + interval '1 hour')`);
+  await p.context().addCookies([{ name: "tvc_google", value: id, url: "http://localhost:3100" }]);
+  await p.goto("/join?google=1");
+  if (await p.getByRole("button", { name: "Continue", exact: true }).isVisible()) await act(p, "Continue");
+  await expect(p.getByText(`You're signed in to Google as ${email}.`)).toBeVisible();
+  await expect(p.getByLabel("Your name")).toHaveValue("Gita Rao");
+  await expect(p.getByLabel("Password")).toHaveCount(0);
+  await p.getByLabel("Username").fill(h);
+  await p.getByLabel("Date of birth").fill(yearsAgo(30));
+  await p.getByLabel("City", { exact: true }).fill("Pune");
+  await p.getByLabel("The details I've given are true.").check();
+  await p.getByLabel(/I agree to the/).check();
+  await act(p, "Create my account");
+  await expect(p).not.toHaveURL(/\/join/);
+  await p.goto("/me");
+  await expect(p.getByRole("heading", { level: 1 })).toContainText("Gita Rao");
+  expect(await sql(`select google_uid, email_verified from users where handle = '${h}'`)).toEqual([{ google_uid: `uid-${run}`, email_verified: true }]);
+  expect(await sql(`select 1 from pending where id = '${id}'`)).toHaveLength(0);
+});
