@@ -1,0 +1,802 @@
+{
+  "meta": {
+    "title": "The Volunteer Club",
+    "description": "Hands, not likes. Find volunteering near you or anywhere in India, tap “I'm in” and show up. Or host your own event or campaign. For individuals and organisations. An initiative by ISHER FOUNDATION."
+  },
+  "brand": {
+    "name": "The Volunteer Club",
+    "by": "by ISHER FOUNDATION",
+    "home": "The Volunteer Club home page",
+    "tagline": "Hands, not likes."
+  },
+  "nav": {
+    "label": "Main",
+    "explore": "Explore",
+    "skills": "Skills for a Cause",
+    "organise": "Organise",
+    "howItWorks": "How it works",
+    "signIn": "Sign in",
+    "join": "Join the Club",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to content",
+    "search": "Search",
+    "searchPlaceholder": "Search or @handle",
+    "highlights": "Highlights",
+    "back": "Back",
+    "top": "Back to top",
+    "me": "Your club page",
+    "host": "Host your own"
+  },
+  "home": {
+    "title": "Hands, not likes.",
+    "lede": "Find a beach clean-up, a tutoring slot or a blood drive near you. Tap “I'm in”, show up, and the hours land on your profile. Or start your own thing and rally your crew.",
+    "ctaFind": "Find a cause near me",
+    "ctaOrganise": "Host your own",
+    "motion": {
+      "pause": "Pause motion",
+      "play": "Play motion"
+    },
+    "feed": {
+      "label": "Volunteering events near you"
+    },
+    "ticker": {
+      "label": "Highlights",
+      "aria": "Highlights: events that wrapped up in the last 12 hours",
+      "item": "@{host} {line}, {city}"
+    },
+    "stories": {
+      "heading": "Pick your cause",
+      "body": "Tap one to see what's happening.",
+      "all": "See everything"
+    },
+    "photos": {
+      "heading": "This is what showing up looks like.",
+      "body": "No likes, no follower counts. Just people turning up for each other."
+    },
+    "how": {
+      "heading": "From scroll to showing up.",
+      "find": {
+        "title": "Find it",
+        "body": "Search by cause, near you or anywhere in India. Online and skill-based work too.",
+        "phrases": [
+          "beach clean-up near me",
+          "blood donation in Pune",
+          "@greenbelt.crew",
+          "teach maths online"
+        ]
+      },
+      "tap": {
+        "title": "Tap “I'm in”",
+        "body": "Once the organiser confirms, you're in the group chat with everyone going. Under 18? A parent approves by email."
+      },
+      "checkIn": {
+        "title": "Check in on the spot",
+        "body": "Snap a photo at the venue. Your location confirms you're there and your hours log themselves."
+      },
+      "certificate": {
+        "title": "Collect your certificate",
+        "body": "Signed by the organiser and saved to your profile, with a QR code anyone can verify. Skills for a Cause volunteers get theirs from The Volunteer Club itself, carrying real thank-you notes from the people they helped."
+      },
+      "ui": {
+        "search": "beach clean-up near me",
+        "result1": "Juhu beach clean-up",
+        "result2": "Versova beach drive",
+        "imIn": "I'm in",
+        "plusOne": "+1",
+        "here": "You're checked in",
+        "certTitle": "Certificate of volunteering",
+        "certHours": "6 hours",
+        "youreIn": "You're in",
+        "thanks": "“You explained it so clearly. Thank you!”",
+        "verified": "Verified",
+        "note": "From the people you helped"
+      }
+    },
+    "organise": {
+      "heading": "Got a cause? Get a crowd.",
+      "body": "Post a one-time event, a months-long campaign, an online task or a call for professionals. Individuals and organisations can both host, and posting costs nothing.",
+      "points": [
+        "Your street, your city or all of India",
+        "Approve people and chat with them",
+        "Live check-ins with photos",
+        "Certificates in one click",
+        "Verified badge for NGOs"
+      ],
+      "crowd": "{count} going",
+      "cardKicker": "Your post",
+      "cardTitle": "Your cause goes here"
+    },
+    "trust": "Love is the only currency here. An initiative by ISHER FOUNDATION.",
+    "both": {
+      "heading": "Join solo, or as an organisation.",
+      "body": "Everyone in the club can do both: show up for someone else's cause, or host your own.",
+      "person": {
+        "title": "Individuals",
+        "body": "Students, professionals, retirees, groups of friends. Give a free morning to a cause, or start a clean-up on your own street."
+      },
+      "org": {
+        "title": "Organisations",
+        "body": "NGOs, clubs, schools, colleges and companies. Host events and campaigns, add your team, or bring them along to volunteer together."
+      },
+      "can": [
+        "Volunteer",
+        "Host events and campaigns"
+      ],
+      "joinPerson": "Join as yourself",
+      "joinOrg": "Join as an organisation"
+    },
+    "skills": {
+      "heading": "Skills for a Cause",
+      "lede": "Not all help needs muscle. Doctors, lawyers, teachers, engineers and other professionals share what they know, mostly online.",
+      "get": {
+        "title": "I need expert guidance",
+        "body": "Pick a field, choose a verified professional and request a slot."
+      },
+      "give": {
+        "title": "I want to serve with my skill",
+        "body": "Get verified once, then offer sessions or answer calls from organisations."
+      },
+      "rule": "No fees. No selling. No leads. Just help.",
+      "cta": "Open Skills for a Cause",
+      "fieldsLabel": "Fields"
+    },
+    "rotator": {
+      "lead": "Show up for",
+      "words": [
+        "cleaner beaches",
+        "kids who love books",
+        "street dogs",
+        "blood banks",
+        "lonely elders",
+        "your own street"
+      ]
+    },
+    "proof": {
+      "heading": "Your profile is your proof.",
+      "body": "Every time you show up, it lands on your profile. Send one link to a college, an employer or your parents.",
+      "points": [
+        "Events you turned up for",
+        "The causes you care about",
+        "Your crew"
+      ],
+      "soonPoints": [
+        "Hours logged for you",
+        "Certificates anyone can verify"
+      ],
+      "name": "Your name",
+      "handle": "your.handle",
+      "city": "Your city",
+      "cta": "Join the Club",
+      "causesLabel": "Causes",
+      "cardLabel": "What a profile looks like",
+      "sticker": "Showed up 12 times"
+    }
+  },
+  "causes": {
+    "environment": "Environment",
+    "education": "Education",
+    "health": "Health",
+    "animals": "Animal welfare",
+    "disaster": "Disaster relief",
+    "elderly": "Elderly care",
+    "womenChildren": "Women and children",
+    "hunger": "Hunger and food",
+    "civic": "Civic and community",
+    "skills": "Skills for a Cause",
+    "other": "Others"
+  },
+  "explore": {
+    "title": "Find your cause",
+    "lede": "Search by cause, place or @handle. Go in person, join from home, or serve with your professional skills.",
+    "searchLabel": "Search causes, places or @handles",
+    "searchPlaceholder": "Try “clean-up”, “Pune” or @greenbelt.crew",
+    "tabsLabel": "Kind of volunteering",
+    "tabs": {
+      "all": "Everything",
+      "ground": "In person",
+      "online": "Online",
+      "skills": "Skills for a Cause"
+    },
+    "cityLabel": "City",
+    "anywhere": "Anywhere in India",
+    "causeLabel": "Cause",
+    "allCauses": "All causes",
+    "nearMe": "Near me",
+    "nearOn": "Nearest to you first",
+    "locating": "Finding you…",
+    "nearFail": "We couldn't get your location. Pick a city instead.",
+    "results": "{count, plural, =0 {Nothing matches yet} one {# opportunity} other {# opportunities}}",
+    "people": "People and organisations",
+    "emptyTitle": "Nothing matches that yet.",
+    "emptyBody": "Try another city or cause, or be the first to host one.",
+    "emptyCta": "Host your own",
+    "clear": "Clear filters",
+    "skillsHint": "sessions with verified professionals, and how to offer your own skills, are on its own page.",
+    "placeLabel": "Where"
+  },
+  "organise": {
+    "title": "Got a cause? Get a crowd.",
+    "lede": "Post it in about three minutes. Individuals and organisations can both host, and posting costs nothing.",
+    "start": "Start your post",
+    "resume": "Continue your draft",
+    "typesHeading": "What you can post",
+    "types": {
+      "event": {
+        "title": "One-time event",
+        "body": "A clean-up, a camp, a drive. One date, one place."
+      },
+      "campaign": {
+        "title": "Ongoing campaign",
+        "body": "Weeks or months long, with regular shifts."
+      },
+      "online": {
+        "title": "Online task",
+        "body": "Tutoring, translation, design, data entry. From anywhere."
+      },
+      "skills": {
+        "title": "Call for a professional",
+        "body": "Need a doctor, lawyer or accountant for a few hours? Ask through Skills for a Cause."
+      }
+    },
+    "afterHeading": "What happens after you post",
+    "after": [
+      "People find it by cause, place or your @handle, and tap “I'm in”.",
+      "You approve each person, or let everyone in automatically.",
+      "Everyone going lands in one group chat.",
+      "On the day, volunteers check in with a photo and their hours are logged.",
+      "Afterwards you sign everyone's certificate in one click."
+    ],
+    "afterNote": "Group chat, photo check-in and certificates are all on your post's page."
+  },
+  "join": {
+    "title": "Join the Club",
+    "lede": "One account lets you volunteer and host. How are you joining?",
+    "stepsLabel": "Sign-up progress",
+    "as": {
+      "legend": "I'm joining as",
+      "person": {
+        "title": "Myself",
+        "body": "Students, professionals, anyone with a free morning."
+      },
+      "org": {
+        "title": "An organisation",
+        "body": "NGO, club, school, college or company. Add up to four teammates after you join."
+      }
+    },
+    "both": "Either way, you can volunteer for others and host your own.",
+    "continue": "Continue",
+    "google": "Continue with Google",
+    "or": "or use your email",
+    "name": "Your name",
+    "orgName": "Organisation name",
+    "orgType": "Type of organisation",
+    "orgTypes": {
+      "ngo": "NGO, trust or society",
+      "club": "Club or community group",
+      "school": "School or college",
+      "company": "Company",
+      "informal": "Informal group",
+      "other": "Other"
+    },
+    "username": "Username",
+    "usernameHint": "Your @handle. It's how people find you.",
+    "usernameOk": "@{name} is available.",
+    "usernameProblems": {
+      "short": "Use at least 3 characters.",
+      "long": "Use 30 characters at most.",
+      "start": "Start with a letter.",
+      "chars": "Use lowercase letters, numbers, dots and underscores only.",
+      "ending": "No dots or underscores at the end or side by side.",
+      "reserved": "That one's reserved. Try another.",
+      "taken": "That one's taken. Try another."
+    },
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters.",
+    "show": "Show",
+    "hide": "Hide",
+    "dob": "Date of birth",
+    "dobHint": "Only you see this. We ask because under-18s need a parent's OK.",
+    "city": "City",
+    "darpan": "NGO Darpan ID (optional)",
+    "darpanHint": "Add it now or later to request a Verified badge.",
+    "contact": "Your name (account owner)",
+    "adult": "I'm 18 or older and allowed to represent this organisation.",
+    "agree": "I agree to the <terms>terms of use</terms> and the <privacy>privacy notice</privacy>.",
+    "truth": "The details I've given are true.",
+    "submit": "Create my account",
+    "back": "Back",
+    "under12": {
+      "title": "You can explore everything without an account.",
+      "body": "Accounts start at age 12. Until then, ask a parent to join and volunteer together.",
+      "cta": "Explore causes"
+    },
+    "parent": {
+      "title": "One more step: a parent's OK",
+      "body": "Because you're under 18, a parent or guardian needs to approve your account. We'll email them a code. They'll also be asked each time you tap “I'm in”.",
+      "email": "Parent or guardian's email",
+      "send": "Send the code to my parent"
+    },
+    "code": {
+      "title": "Check your inbox",
+      "body": "We've sent a 6-digit code to {email}.",
+      "parentBody": "We've sent a 6-digit code to your parent at {email}. Ask them for it.",
+      "label": "6-digit code",
+      "verify": "Verify",
+      "resend": "Send a new code",
+      "shown": "Email isn't connected yet, so here's the code: {code}"
+    },
+    "errors": {
+      "name": "Enter your name.",
+      "orgName": "Enter the organisation's name.",
+      "email": "Enter a valid email address.",
+      "password": "Use at least 8 characters.",
+      "dob": "Enter your date of birth.",
+      "city": "Enter your city.",
+      "agree": "Tick both boxes to continue.",
+      "adult": "Confirm you're 18 or older.",
+      "parentEmail": "Enter your parent's email address. It must be different from yours.",
+      "profession": "Enter your profession.",
+      "other": "Fill this in."
+    },
+    "haveAccount": "Already in the club?",
+    "signIn": "Sign in",
+    "orgTypeOther": "What kind of organisation?",
+    "skill": {
+      "toggle": "I also want to serve with a professional skill",
+      "hint": "Doctors, lawyers, teachers, engineers, accountants, designers and more. After you join, we'll ask for your registration or licence so our team can verify you.",
+      "field": "Your field",
+      "other": "Name your field",
+      "profession": "Your profession",
+      "professionPlaceholder": "General physician"
+    },
+    "googleReady": "You're signed in to Google as {email}. Just a few more details.",
+    "welcome": "Welcome to the Club!"
+  },
+  "signIn": {
+    "title": "Sign in",
+    "lede": "Good to see you again.",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "google": "Continue with Google",
+    "or": "or use your email",
+    "forgot": "Forgot your password?",
+    "new": "New here?",
+    "join": "Join the Club",
+    "errors": {
+      "email": "Enter a valid email address.",
+      "password": "Enter your password."
+    }
+  },
+  "footer": {
+    "about": "People who host social causes, and people who show up for them, in one club.",
+    "platform": "Platform",
+    "policies": "Policies",
+    "copyright": "© {year} ISHER FOUNDATION",
+    "initiative": "An initiative by ISHER FOUNDATION",
+    "cta": "Join the Club"
+  },
+  "legal": {
+    "draft": "Draft. This page is a placeholder and will be reviewed by a lawyer before launch.",
+    "toBeWritten": "To be written.",
+    "terms": {
+      "title": "Terms of use",
+      "intro": "The rules for using The Volunteer Club, whether you volunteer, organise or both.",
+      "sections": [
+        "Who we are",
+        "Who can use the platform",
+        "Your account",
+        "Organising events and campaigns",
+        "Volunteering",
+        "Content you post",
+        "What isn't allowed",
+        "Suspension and closing accounts",
+        "Limits of our liability",
+        "Changes to these terms",
+        "Contact us"
+      ]
+    },
+    "privacy": {
+      "title": "Privacy notice",
+      "intro": "What personal data we collect, why, and the rights you have under India's Digital Personal Data Protection Act, 2023.",
+      "sections": [
+        "What this notice covers",
+        "Personal data we collect",
+        "Why we use it",
+        "Your consent and how to withdraw it",
+        "Children and parental consent",
+        "Who we share data with",
+        "How long we keep data",
+        "Your rights: access, correction, erasure and nominating someone",
+        "Security and data breaches",
+        "Grievance officer",
+        "Changes to this notice"
+      ]
+    },
+    "guidelines": {
+      "title": "Community guidelines",
+      "intro": "How we expect everyone on The Volunteer Club to behave, online and on the ground.",
+      "sections": [
+        "Be respectful",
+        "Keep people safe, especially children",
+        "Be honest about who you are",
+        "No selling, soliciting or fundraising scams",
+        "Photos and consent",
+        "Reporting and what happens next"
+      ]
+    },
+    "professional": {
+      "title": "Professional volunteering policy",
+      "intro": "For doctors, lawyers, tutors and other professionals who volunteer their skills.",
+      "sections": [
+        "Who this applies to",
+        "How we verify credentials",
+        "No marketing, leads or payment",
+        "Testimonials",
+        "Your professional responsibility",
+        "What happens if the policy is broken"
+      ]
+    },
+    "disclaimer": {
+      "title": "Participation disclaimer",
+      "intro": "What you should know before you take part in an event found on The Volunteer Club.",
+      "sections": [
+        "Organisers are responsible for on-ground safety",
+        "Taking part is your choice",
+        "Volunteers under 18",
+        "In an emergency",
+        "What The Volunteer Club does and doesn't do"
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The link may be old or mistyped.",
+    "cta": "Go to the home page"
+  },
+  "skillFields": {
+    "health": {
+      "name": "Health",
+      "who": "Doctors, nurses, physiotherapists"
+    },
+    "legal": {
+      "name": "Legal",
+      "who": "Lawyers and paralegals"
+    },
+    "education": {
+      "name": "Teaching",
+      "who": "Teachers and tutors"
+    },
+    "tech": {
+      "name": "Engineering and tech",
+      "who": "Engineers, developers, architects"
+    },
+    "finance": {
+      "name": "Money and tax",
+      "who": "Chartered accountants, bankers"
+    },
+    "mind": {
+      "name": "Mind and wellbeing",
+      "who": "Counsellors and psychologists"
+    },
+    "careers": {
+      "name": "Careers",
+      "who": "Mentors and recruiters"
+    },
+    "creative": {
+      "name": "Design and media",
+      "who": "Designers, writers, photographers"
+    },
+    "other": {
+      "name": "Other",
+      "who": "Any other profession or skill"
+    }
+  },
+  "opp": {
+    "going": "{going} going",
+    "spotsLeft": "{left, plural, =0 {Full} one {# spot left} other {# spots left}}",
+    "imIn": "I'm in",
+    "youreIn": "You're in",
+    "comments": "{count, plural, one {# comment} other {# comments}}",
+    "kind": {
+      "event": "One-time event",
+      "campaign": "Ongoing campaign"
+    },
+    "mode": {
+      "venue": "In person",
+      "area": "Wherever you are",
+      "online": "Online"
+    },
+    "age": {
+      "16": "16 and older",
+      "18": "18 and older",
+      "all": "Open to all members (12+)",
+      "guardian": "All members; under-16s come with a parent"
+    },
+    "needs": "Needs a professional: {field}",
+    "kmAway": "{km} km from you",
+    "verifiedOrg": "Verified organisation",
+    "verifiedPro": "Verified professional",
+    "status": {
+      "parent": "Waiting for a parent",
+      "pending": "Request sent",
+      "waitlist": "On the waiting list",
+      "declined": "Not this time"
+    }
+  },
+  "event": {
+    "back": "All opportunities",
+    "when": "When",
+    "where": "Where",
+    "who": "Who can join",
+    "how": "Getting confirmed",
+    "tasks": "What you'll do",
+    "bring": "What to bring",
+    "host": "Hosted by",
+    "approval": {
+      "auto": "You're confirmed as soon as you tap “I'm in”.",
+      "manual": "The organiser confirms each volunteer."
+    },
+    "onlineNote": "The joining link is shared once you're confirmed.",
+    "areaNote": "Take part from wherever you are and check in with a photo.",
+    "share": "Copy link",
+    "copied": "Link copied",
+    "copyFail": "Couldn't copy. Copy the address from your browser instead.",
+    "commentsHeading": "Questions and comments",
+    "noComments": "No questions yet. Ask the first one.",
+    "organiser": "Organiser",
+    "report": "Report this post",
+    "max": "Up to {max} people. After that there's a waiting list.",
+    "commentLabel": "Ask a question or leave a comment",
+    "commentPlaceholder": "Is parking available? Can I bring a friend?",
+    "commentPost": "Post",
+    "commentYou": "you",
+    "commentRule": "Be kind. Organisers can hide comments that break the community guidelines.",
+    "reportPlaceholder": "What's wrong with this post?",
+    "reportSend": "Send report",
+    "reported": "Thanks. Our team will take a look.",
+    "hide": "Hide"
+  },
+  "profile": {
+    "kind": {
+      "person": "Individual",
+      "org": "Organisation",
+      "pro": "Professional"
+    },
+    "stats": {
+      "events": "Events",
+      "hours": "Hours given",
+      "crew": "Crew"
+    },
+    "crew": {
+      "addPerson": "Add to crew",
+      "requested": "Request sent",
+      "joinOrg": "Join their crew",
+      "inCrew": "You're in their crew"
+    },
+    "causes": "Cares about",
+    "hosting": "Hosting now",
+    "nothingHosted": "Nothing live right now.",
+    "sessions": "Open sessions"
+  },
+  "skills": {
+    "title": "Skills for a Cause",
+    "lede": "Not all help needs muscle. Here, doctors, lawyers, teachers, engineers and other professionals share what they know. Most of it happens online.",
+    "tabsLabel": "What brings you here?",
+    "tabs": {
+      "get": "I need expert guidance",
+      "give": "I want to serve with my skill"
+    },
+    "fieldsLabel": "Field",
+    "allFields": "All fields",
+    "sessionsHeading": "Open sessions",
+    "slots": "{left} of {total} slots left",
+    "request": "Request a slot",
+    "requested": "Requested",
+    "languages": "Languages: {list}",
+    "noSessions": "No open sessions in this field yet.",
+    "getSteps": {
+      "heading": "How getting guidance works",
+      "items": [
+        {
+          "title": "Pick a field and a session",
+          "body": "Every professional here has had their credentials checked by a person on our team."
+        },
+        {
+          "title": "Request a slot",
+          "body": "Say in a line or two what you need. The professional confirms and shares a call link."
+        },
+        {
+          "title": "Talk it through",
+          "body": "Afterwards you can leave a short thank-you that appears on their profile."
+        }
+      ]
+    },
+    "giveSteps": {
+      "heading": "How giving your skills works",
+      "items": [
+        {
+          "title": "Join and name your profession",
+          "body": "Create your profile and choose your field."
+        },
+        {
+          "title": "Get verified",
+          "body": "Upload your registration or licence. A person on our team checks it, and we delete the file once we've decided."
+        },
+        {
+          "title": "Offer sessions or answer calls",
+          "body": "Set your own hours, or take up a request an organisation has posted."
+        },
+        {
+          "title": "Let your profile speak",
+          "body": "Hours given and thank-you notes from the people you helped. That's your reward, and it's a good one."
+        }
+      ]
+    },
+    "giveCta": "Join as a professional",
+    "requestsHeading": "Organisations calling for professionals",
+    "rulesHeading": "The ground rules",
+    "rules": [
+      "No fees. Not during the session, not after.",
+      "No marketing, and no collecting contacts to sell to later.",
+      "Guidance here doesn't replace your own doctor or lawyer. In an emergency, call 112."
+    ],
+    "policyLink": "Read the professional volunteering policy"
+  },
+  "wizard": {
+    "title": "New post",
+    "stepOf": "Step {n} of {total}",
+    "back": "Back",
+    "next": "Continue",
+    "saved": "Draft saved on this device",
+    "discard": "Start over",
+    "progress": "Your progress",
+    "steps": {
+      "type": "What is it?",
+      "basics": "The basics",
+      "whenWhere": "When and where",
+      "who": "Who you need",
+      "review": "Check and publish"
+    },
+    "type": {
+      "legend": "What kind of post is this?",
+      "cause": "Which cause is it for?",
+      "skillField": "Which kind of professional do you need?",
+      "otherCause": "Name the cause",
+      "otherCauseHint": "A few words, like “Road safety” or “Mental health”.",
+      "otherSkill": "Which profession or skill?"
+    },
+    "basics": {
+      "titleLabel": "Title",
+      "titleHint": "Say what and where, like “Plant 500 saplings in Sector 21 park”.",
+      "summaryLabel": "What's it about?",
+      "summaryHint": "Two or three sentences. Why does it matter?",
+      "tasksLabel": "What will volunteers do?",
+      "tasksHint": "One task per line.",
+      "photoNote": "Posts without one get a coloured cause tile.",
+      "photoLabel": "Photo (optional)",
+      "photoPick": "Add a photo",
+      "photoChange": "Change photo",
+      "photoRemove": "Remove"
+    },
+    "when": {
+      "date": "Date",
+      "time": "Start time",
+      "duration": "How long does it take?",
+      "durationPlaceholder": "3 hours",
+      "schedule": "When does it run?",
+      "schedulePlaceholder": "Every Saturday, 4 pm",
+      "whereLegend": "Where does it happen?",
+      "venue": {
+        "title": "At a venue",
+        "body": "One place people come to."
+      },
+      "area": {
+        "title": "Across an area",
+        "body": "People take part wherever they are, inside the area you choose."
+      },
+      "online": {
+        "title": "Online",
+        "body": "You share the link once people are confirmed."
+      },
+      "address": "Venue name and address",
+      "city": "City",
+      "areaSize": "How big is the area?",
+      "areaCentre": "Centred on (locality or city)",
+      "areas": {
+        "street": "My street (500 m)",
+        "km5": "Within 5 km",
+        "km25": "Within 25 km",
+        "place": "A whole city, state or country"
+      },
+      "place": "Which place?",
+      "placeHint": "Start typing and pick from the list. Your post is pinned to that place, so people searching in or near it will find it."
+    },
+    "who": {
+      "needed": "How many volunteers do you need?",
+      "age": "Who can join?",
+      "approvalLegend": "How do people get confirmed?",
+      "auto": {
+        "title": "Automatically",
+        "body": "Anyone who taps “I'm in” is confirmed until it's full."
+      },
+      "manual": {
+        "title": "I approve each person",
+        "body": "You see each request and say yes or no."
+      },
+      "bring": "What should they bring?",
+      "bringHint": "One item per line. Leave it empty if nothing.",
+      "max": "Maximum people allowed",
+      "maxHint": "Required. Once this many are in, others join a waiting list."
+    },
+    "review": {
+      "heading": "Here's how it will look",
+      "publish": "Publish",
+      "edit": "Edit",
+      "safety": "I'll look after volunteers' safety on the ground and follow the <link>community guidelines</link>.",
+      "yourHandle": "your.handle",
+      "titleFallback": "Your title",
+      "placeFallback": "Your place",
+      "people": "{needed} needed, {max} at most",
+      "publishing": "Publishing…"
+    },
+    "done": {
+      "title": "Your post is live.",
+      "body": "People can find it by cause, place or your @handle. Share the link to get the first few in.",
+      "view": "See your post",
+      "manage": "Run your post",
+      "explore": "See what others are hosting"
+    },
+    "errors": {
+      "title": "Give it a title of at least 8 characters.",
+      "summary": "Add a sentence or two about it.",
+      "date": "Pick a date.",
+      "schedule": "Say when it runs.",
+      "address": "Add the venue.",
+      "city": "Add the city.",
+      "centre": "Say where the area is centred.",
+      "needed": "Enter a number from 1 to 5,000.",
+      "safety": "Tick the box to continue.",
+      "otherCause": "Name the cause.",
+      "otherSkill": "Name the profession or skill.",
+      "place": "Pick a place from the list.",
+      "max": "Enter a maximum that's at least the number you need (up to 10,000)."
+    },
+    "backAria": "Go back",
+    "needAccount": "Join the Club to publish. Your draft is saved on this device and will be waiting for you."
+  },
+  "highlights": {
+    "title": "Highlights",
+    "lede": "Events and drives that wrapped up in the last 12 hours, and the people who made them happen.",
+    "placeLabel": "Show highlights in",
+    "ago": "Wrapped up {hours, plural, one {# hour} other {# hours}} ago",
+    "showedUp": "showed up",
+    "hoursGiven": "hours given",
+    "emptyTitle": "Nothing wrapped up here in the last 12 hours.",
+    "emptyBody": "Be the reason there's a highlight tomorrow.",
+    "emptyCta": "Find a cause near me",
+    "everywhere": "Show everywhere",
+    "stats": "The numbers",
+    "achievements": "What got done",
+    "hostNext": "See what @{host} is hosting next",
+    "all": "All highlights",
+    "peopleEach": "hours each, on average"
+  },
+  "places": {
+    "placeholder": "Type a city, state or country",
+    "noMatch": "No place found. Check the spelling.",
+    "anywhere": "Anywhere"
+  },
+  "location": {
+    "ask": "Where are you?",
+    "why": "We show the causes and highlights nearest to you.",
+    "useGps": "Use my location",
+    "locating": "Finding you…",
+    "city": "Or type your city",
+    "near": "Near {place}",
+    "change": "Change",
+    "fail": "We couldn't get your location. Type your city instead."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "the-volunteer-club",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "db:clear-samples": "tsx scripts/clear-samples.ts",
+    "test": "tsx tests/google.ts && playwright test",
+    "db:password": "tsx scripts/db-password.ts",
+    "db:setup": "tsx scripts/db-setup.ts"
+  },
+  "dependencies": {
+    "firebase": "13.5.1",
+    "jose": "6.3.1",
+    "next": "16.5.3",
+    "next-intl": "4.17.5",
+    "nodemailer": "11.4.1",
+    "postgres": "4.4.0",
+    "qrcode": "1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^20",
+    "@types/nodemailer": "*",
+    "@types/qrcode": "*",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "4.3.5",
+    "tsx": "^4",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "@tailwindcss/node": {
+      "magic-string": "0.30.21"
+    }
+  },
+  "engines": {
+    "node": ">=20.17"
+  }
+}

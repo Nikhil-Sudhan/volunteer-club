@@ -1,0 +1,686 @@
+{
+  "posts": [
+    {
+      "slug": "plant-500-saplings",
+      "title": "Plant 500 saplings in Sector 21 park",
+      "summary": "The park lost most of its shade trees in last year's storms. We have 500 native saplings and need hands to get them in the ground before the weekend ends.",
+      "tasks": [
+        "Dig pits and plant saplings",
+        "Water and stake each one",
+        "Tag saplings for tracking"
+      ],
+      "cause": "environment",
+      "kind": "event",
+      "mode": "venue",
+      "host": "greenbelt.crew",
+      "place": "Sector 21 park, Chandigarh",
+      "city": "Chandigarh",
+      "lat": 30.7225,
+      "lng": 76.7794,
+      "when": "This Sunday, 7 am",
+      "duration": "3 hours",
+      "going": 86,
+      "needed": 120,
+      "max": 150,
+      "age": "guardian",
+      "approval": "auto",
+      "bring": [
+        "Water bottle",
+        "Cap or hat",
+        "Gloves if you have them"
+      ],
+      "image": "tree-planting",
+      "imageAlt": "Two volunteers in green vests planting a sapling in a park",
+      "comments": [
+        {
+          "handle": "riya.s",
+          "text": "Is parking available near the gate?"
+        },
+        {
+          "handle": "greenbelt.crew",
+          "text": "Yes, use the Sector 21-C entrance. Tools are provided.",
+          "fromHost": true
+        }
+      ]
+    },
+    {
+      "slug": "saturday-reading-circle",
+      "title": "Saturday reading circle for Classes 3 to 5",
+      "summary": "Read aloud with small groups of children at the community library and help them pick their next book.",
+      "tasks": [
+        "Read with a group of 4 to 5 children",
+        "Help with new words",
+        "Log the books they finish"
+      ],
+      "cause": "education",
+      "kind": "campaign",
+      "mode": "venue",
+      "host": "readingcircle.club",
+      "place": "Community library, Model Town, Ludhiana",
+      "city": "Ludhiana",
+      "lat": 30.901,
+      "lng": 75.8573,
+      "when": "Every Saturday, 4 pm",
+      "duration": "90 minutes a week",
+      "going": 9,
+      "needed": 12,
+      "max": 14,
+      "age": "18",
+      "approval": "manual",
+      "bring": [
+        "A government photo ID for the first visit"
+      ],
+      "image": "reading-circle",
+      "imageAlt": "A volunteer reading a picture book with a group of children",
+      "comments": [
+        {
+          "handle": "devansh",
+          "text": "Can I join for alternate Saturdays only?"
+        }
+      ]
+    },
+    {
+      "slug": "blood-donation-camp-pune",
+      "title": "Blood donation camp",
+      "summary": "City hospitals are short of O and B groups. Donate, or help us run registration and the refreshments desk.",
+      "tasks": [
+        "Donate blood (if eligible)",
+        "Run the registration desk",
+        "Look after donors while they rest"
+      ],
+      "cause": "health",
+      "kind": "event",
+      "mode": "venue",
+      "host": "bloodline.pune",
+      "place": "Deccan Gymkhana hall, Pune",
+      "city": "Pune",
+      "lat": 18.5167,
+      "lng": 73.8415,
+      "when": "Saturday, 10 am",
+      "duration": "5 hours, come for any part",
+      "going": 44,
+      "needed": 60,
+      "max": 75,
+      "age": "18",
+      "approval": "auto",
+      "bring": [
+        "Photo ID",
+        "Eat a proper breakfast first"
+      ],
+      "image": "blood-donation",
+      "imageAlt": "Donors resting on beds at a blood donation camp with a nurse nearby",
+      "comments": []
+    },
+    {
+      "slug": "dog-shelter-morning-shift",
+      "title": "Morning care shift at the dog shelter",
+      "summary": "Forty rescued dogs need feeding, walking and clean kennels every morning. Pick the days that suit you.",
+      "tasks": [
+        "Feed and walk the dogs",
+        "Clean kennels",
+        "Help the vet on Thursdays"
+      ],
+      "cause": "animals",
+      "kind": "campaign",
+      "mode": "venue",
+      "host": "paws.collective",
+      "place": "Paws shelter, Mansarovar, Jaipur",
+      "city": "Jaipur",
+      "lat": 26.8505,
+      "lng": 75.7628,
+      "when": "Daily, 8 am",
+      "duration": "2 hours a shift",
+      "going": 5,
+      "needed": 8,
+      "max": 10,
+      "age": "16",
+      "approval": "manual",
+      "bring": [
+        "Closed shoes",
+        "Clothes you don't mind getting muddy"
+      ],
+      "image": "animal-shelter",
+      "imageAlt": "Volunteers treating a puppy at an animal shelter",
+      "comments": []
+    },
+    {
+      "slug": "seniors-health-camp",
+      "title": "Free BP and sugar check-up camp for seniors",
+      "summary": "A walk-in camp for the elderly in Arera Colony. Nurses do the checks; volunteers guide people, fill forms and keep the queue moving.",
+      "tasks": [
+        "Welcome and seat seniors",
+        "Fill in record cards",
+        "Walk people home if they need it"
+      ],
+      "cause": "elderly",
+      "kind": "event",
+      "mode": "venue",
+      "host": "sehat.saathi",
+      "place": "Arera Colony community hall, Bhopal",
+      "city": "Bhopal",
+      "lat": 23.2156,
+      "lng": 77.4304,
+      "when": "Next Sunday, 9 am",
+      "duration": "4 hours",
+      "going": 14,
+      "needed": 20,
+      "max": 25,
+      "age": "16",
+      "approval": "auto",
+      "bring": [
+        "Water bottle"
+      ],
+      "image": "health-camp",
+      "imageAlt": "Volunteers checking the blood pressure of elderly people at a health camp",
+      "comments": []
+    },
+    {
+      "slug": "clean-your-street",
+      "title": "Clean Your Street",
+      "summary": "No venue, no bus ride. Step outside, clean the stretch in front of your home with your neighbours, and check in with a photo from wherever you are.",
+      "tasks": [
+        "Pick a stretch of your own street",
+        "Sweep, collect and sort the waste",
+        "Check in with a before-and-after photo"
+      ],
+      "cause": "civic",
+      "kind": "campaign",
+      "mode": "area",
+      "host": "sana.m",
+      "place": "All of India",
+      "area": {
+        "name": "India",
+        "type": "country",
+        "country": "India"
+      },
+      "when": "Every Sunday morning",
+      "duration": "1 hour",
+      "going": 212,
+      "needed": 1000,
+      "max": 1250,
+      "age": "all",
+      "approval": "auto",
+      "bring": [
+        "Broom",
+        "Two bags: wet and dry waste",
+        "Gloves"
+      ],
+      "comments": [
+        {
+          "handle": "kabir.j",
+          "text": "Did our lane in Indore today. 14 neighbours turned up."
+        }
+      ]
+    },
+    {
+      "slug": "marina-beach-clean-up",
+      "title": "Marina beach clean-up",
+      "summary": "An early-morning sweep of the stretch near the lighthouse before the crowds arrive.",
+      "tasks": [
+        "Collect plastic and glass",
+        "Sort for recycling",
+        "Weigh and record the haul"
+      ],
+      "cause": "environment",
+      "kind": "event",
+      "mode": "venue",
+      "host": "greenbelt.crew",
+      "place": "Marina beach lighthouse, Chennai",
+      "city": "Chennai",
+      "lat": 13.0398,
+      "lng": 80.2795,
+      "when": "Sunday 20 Dec, 6 am",
+      "duration": "2 hours",
+      "going": 23,
+      "needed": 40,
+      "max": 50,
+      "age": "guardian",
+      "approval": "auto",
+      "bring": [
+        "Cap",
+        "Water bottle"
+      ],
+      "comments": []
+    },
+    {
+      "slug": "online-maths-tutoring",
+      "title": "Online maths tutoring for Class 8",
+      "summary": "One hour a week on a video call with two students from a government school. We give you the lesson plan.",
+      "tasks": [
+        "Teach one chapter a week",
+        "Set and check a short worksheet",
+        "Share a two-line progress note"
+      ],
+      "cause": "education",
+      "kind": "campaign",
+      "mode": "online",
+      "host": "readingcircle.club",
+      "place": "Online",
+      "when": "Weekday evenings, you choose the day",
+      "duration": "1 hour a week for 8 weeks",
+      "going": 7,
+      "needed": 10,
+      "max": 12,
+      "age": "18",
+      "approval": "manual",
+      "bring": [
+        "Laptop or phone with a stable connection"
+      ],
+      "comments": []
+    },
+    {
+      "slug": "tenant-rights-legal-desk",
+      "title": "Two lawyers needed for a tenants' rights help desk",
+      "summary": "We run a monthly help desk for tenants facing eviction. We need two advocates to explain people's options and review notices.",
+      "tasks": [
+        "Explain rights and next steps in plain language",
+        "Review notices and agreements",
+        "Refer cases that need full representation"
+      ],
+      "cause": "skills",
+      "kind": "event",
+      "mode": "venue",
+      "skill": "legal",
+      "host": "nyay.mitra",
+      "place": "Lajpat Nagar community centre, Delhi",
+      "city": "Delhi",
+      "lat": 28.5677,
+      "lng": 77.2433,
+      "when": "Saturday 19 Dec, 11 am",
+      "duration": "3 hours",
+      "going": 1,
+      "needed": 2,
+      "max": 2,
+      "age": "18",
+      "approval": "manual",
+      "bring": [
+        "Bar Council ID"
+      ],
+      "comments": []
+    },
+    {
+      "slug": "ngo-annual-accounts",
+      "title": "Help a small shelter file its annual accounts",
+      "summary": "Our books are in order but we can't afford an accountant this year. We need a chartered accountant to review and file.",
+      "tasks": [
+        "Review the year's ledger",
+        "Prepare the income and expenditure statement",
+        "Guide us through filing"
+      ],
+      "cause": "skills",
+      "kind": "event",
+      "mode": "online",
+      "skill": "finance",
+      "host": "paws.collective",
+      "place": "Online",
+      "when": "Any time before 31 Dec",
+      "duration": "About 6 hours in total",
+      "going": 0,
+      "needed": 1,
+      "max": 1,
+      "age": "18",
+      "approval": "manual",
+      "bring": [],
+      "comments": []
+    }
+  ],
+  "featured": [
+    "plant-500-saplings",
+    "saturday-reading-circle",
+    "blood-donation-camp-pune",
+    "dog-shelter-morning-shift",
+    "seniors-health-camp"
+  ],
+  "profiles": [
+    {
+      "handle": "greenbelt.crew",
+      "name": "Greenbelt Crew",
+      "kind": "org",
+      "verified": true,
+      "city": "Chandigarh",
+      "bio": "We plant native trees and clean up parks and beaches. Tools provided, all ages welcome.",
+      "causes": [
+        "environment",
+        "civic"
+      ],
+      "events": 34,
+      "hours": 5120,
+      "crew": 1840
+    },
+    {
+      "handle": "readingcircle.club",
+      "name": "Reading Circle",
+      "kind": "org",
+      "verified": true,
+      "city": "Ludhiana",
+      "bio": "Weekend reading and tutoring for children in government schools.",
+      "causes": [
+        "education",
+        "womenChildren"
+      ],
+      "events": 21,
+      "hours": 2310,
+      "crew": 620
+    },
+    {
+      "handle": "bloodline.pune",
+      "name": "Bloodline Pune",
+      "kind": "org",
+      "verified": true,
+      "city": "Pune",
+      "bio": "Student-run blood donation camps with the city's blood banks.",
+      "causes": [
+        "health"
+      ],
+      "events": 48,
+      "hours": 3900,
+      "crew": 2210
+    },
+    {
+      "handle": "paws.collective",
+      "name": "Paws Collective",
+      "kind": "org",
+      "city": "Jaipur",
+      "bio": "A volunteer-run shelter for injured and abandoned street dogs.",
+      "causes": [
+        "animals"
+      ],
+      "events": 12,
+      "hours": 4480,
+      "crew": 730
+    },
+    {
+      "handle": "sehat.saathi",
+      "name": "Sehat Saathi",
+      "kind": "org",
+      "verified": true,
+      "city": "Bhopal",
+      "bio": "Free neighbourhood health camps for senior citizens.",
+      "causes": [
+        "elderly",
+        "health"
+      ],
+      "events": 17,
+      "hours": 1650,
+      "crew": 410
+    },
+    {
+      "handle": "nyay.mitra",
+      "name": "Nyay Mitra",
+      "kind": "org",
+      "verified": true,
+      "city": "Delhi",
+      "bio": "Help desks that explain housing and consumer rights in plain language.",
+      "causes": [
+        "skills",
+        "civic"
+      ],
+      "events": 9,
+      "hours": 540,
+      "crew": 260
+    },
+    {
+      "handle": "sana.m",
+      "name": "Sana M.",
+      "kind": "person",
+      "city": "Indore",
+      "bio": "Started Clean Your Street with six neighbours. Now it runs in 40 cities.",
+      "causes": [
+        "civic",
+        "environment"
+      ],
+      "events": 26,
+      "hours": 310,
+      "crew": 980
+    },
+    {
+      "handle": "riya.s",
+      "name": "Riya S.",
+      "kind": "person",
+      "city": "Chandigarh",
+      "bio": "Design student. Sundays are for planting trees.",
+      "causes": [
+        "environment",
+        "animals"
+      ],
+      "events": 11,
+      "hours": 42,
+      "crew": 38
+    },
+    {
+      "handle": "dr.kavya",
+      "name": "Dr Kavya N.",
+      "kind": "pro",
+      "verified": true,
+      "city": "Bengaluru",
+      "bio": "General physician. I give two hours every Sunday to people who can't easily reach a clinic.",
+      "causes": [
+        "skills",
+        "health"
+      ],
+      "events": 31,
+      "hours": 96,
+      "crew": 540,
+      "field": "health",
+      "profession": "General physician"
+    },
+    {
+      "handle": "adv.rohan",
+      "name": "Adv. Rohan T.",
+      "kind": "pro",
+      "verified": true,
+      "city": "Delhi",
+      "bio": "Advocate. Tenancy, consumer and labour matters, explained without the jargon.",
+      "causes": [
+        "skills"
+      ],
+      "events": 18,
+      "hours": 61,
+      "crew": 290,
+      "field": "legal",
+      "profession": "Advocate"
+    },
+    {
+      "handle": "meher.writes",
+      "name": "Meher K.",
+      "kind": "pro",
+      "verified": true,
+      "city": "Amritsar",
+      "bio": "English teacher. Board-exam doubt clearing on weekday evenings.",
+      "causes": [
+        "skills",
+        "education"
+      ],
+      "events": 40,
+      "hours": 120,
+      "crew": 410,
+      "field": "education",
+      "profession": "English teacher"
+    },
+    {
+      "handle": "ca.nidhi",
+      "name": "CA Nidhi A.",
+      "kind": "pro",
+      "verified": true,
+      "city": "Mumbai",
+      "bio": "Chartered accountant. First salary, first tax return: I'll walk you through it.",
+      "causes": [
+        "skills"
+      ],
+      "events": 14,
+      "hours": 38,
+      "crew": 175,
+      "field": "finance",
+      "profession": "Chartered accountant"
+    }
+  ],
+  "guidance": [
+    {
+      "slug": "ask-a-doctor",
+      "title": "Ask a doctor: general health guidance",
+      "pro": "dr.kavya",
+      "field": "health",
+      "when": "Sundays, 6 to 8 pm",
+      "length": "15 minutes each",
+      "slotsLeft": 3,
+      "slots": 8,
+      "languages": [
+        "Hindi",
+        "English",
+        "Kannada"
+      ]
+    },
+    {
+      "slug": "tenant-consumer-rights",
+      "title": "Tenant and consumer rights: know your options",
+      "pro": "adv.rohan",
+      "field": "legal",
+      "when": "Saturdays, 5 to 7 pm",
+      "length": "20 minutes each",
+      "slotsLeft": 2,
+      "slots": 6,
+      "languages": [
+        "Hindi",
+        "English"
+      ]
+    },
+    {
+      "slug": "class-10-english",
+      "title": "Class 10 English: doubt-clearing hour",
+      "pro": "meher.writes",
+      "field": "education",
+      "when": "Wednesdays, 7 pm",
+      "length": "1 hour, group of 10",
+      "slotsLeft": 5,
+      "slots": 10,
+      "languages": [
+        "English",
+        "Punjabi",
+        "Hindi"
+      ]
+    },
+    {
+      "slug": "first-tax-return",
+      "title": "Your first tax return, step by step",
+      "pro": "ca.nidhi",
+      "field": "finance",
+      "when": "Sunday 20 Dec, 11 am",
+      "length": "45 minutes, group of 20",
+      "slotsLeft": 9,
+      "slots": 20,
+      "languages": [
+        "Hindi",
+        "English"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "slug": "saplings-sector-17",
+      "host": "greenbelt.crew",
+      "line": "planted 420 saplings with 96 volunteers",
+      "title": "Sector 17 plaza plantation drive",
+      "summary": "Ninety-six people turned a bare stretch beside the plaza into the start of a shaded walkway.",
+      "achievements": [
+        "420 native saplings planted",
+        "Every sapling staked, watered and tagged",
+        "11 neighbours signed up to water them weekly"
+      ],
+      "cause": "environment",
+      "city": "Chandigarh",
+      "hoursAgo": 2,
+      "showedUp": 96,
+      "hoursGiven": 288,
+      "image": "tree-planting"
+    },
+    {
+      "slug": "blood-camp-kothrud",
+      "host": "bloodline.pune",
+      "line": "collected 118 units of blood",
+      "title": "Kothrud blood donation camp",
+      "summary": "A five-hour camp that restocked two city blood banks before the holiday rush.",
+      "achievements": [
+        "118 units collected",
+        "37 first-time donors",
+        "Both partner blood banks restocked for O and B groups"
+      ],
+      "cause": "health",
+      "city": "Pune",
+      "hoursAgo": 4,
+      "showedUp": 141,
+      "hoursGiven": 210,
+      "image": "blood-donation"
+    },
+    {
+      "slug": "reading-marathon",
+      "host": "readingcircle.club",
+      "line": "finished 64 storybooks with 40 children",
+      "title": "Sunday reading marathon",
+      "summary": "Fourteen volunteers and forty children read from morning to lunch at the community library.",
+      "achievements": [
+        "64 storybooks finished",
+        "40 children took a book home",
+        "6 volunteers signed up for the weekly circle"
+      ],
+      "cause": "education",
+      "city": "Ludhiana",
+      "hoursAgo": 5,
+      "showedUp": 14,
+      "hoursGiven": 42,
+      "image": "reading-circle"
+    },
+    {
+      "slug": "street-clean-indore",
+      "host": "sana.m",
+      "line": "cleaned 31 lanes with 260 neighbours",
+      "title": "Clean Your Street: Indore morning",
+      "summary": "One hour, 31 lanes, and neighbours who had never spoken to each other sweeping side by side.",
+      "achievements": [
+        "31 lanes cleaned",
+        "1.2 tonnes of waste sorted into wet and dry",
+        "9 lanes set up their own monthly clean-up"
+      ],
+      "cause": "civic",
+      "city": "Indore",
+      "hoursAgo": 7,
+      "showedUp": 260,
+      "hoursGiven": 260
+    },
+    {
+      "slug": "seniors-camp-arera",
+      "host": "sehat.saathi",
+      "line": "checked 180 seniors at a free health camp",
+      "title": "Arera Colony seniors' health camp",
+      "summary": "A walk-in morning of blood pressure and sugar checks for the neighbourhood's elders.",
+      "achievements": [
+        "180 seniors checked",
+        "23 referred to a doctor for follow-up",
+        "14 walked home by volunteers"
+      ],
+      "cause": "elderly",
+      "city": "Bhopal",
+      "hoursAgo": 9,
+      "showedUp": 22,
+      "hoursGiven": 88,
+      "image": "health-camp"
+    },
+    {
+      "slug": "shelter-vaccination",
+      "host": "paws.collective",
+      "line": "vaccinated 52 street dogs",
+      "title": "Mansarovar vaccination morning",
+      "summary": "Twelve volunteers and one vet worked through three colonies before noon.",
+      "achievements": [
+        "52 street dogs vaccinated",
+        "8 injured dogs brought in for treatment",
+        "3 colonies covered"
+      ],
+      "cause": "animals",
+      "city": "Jaipur",
+      "hoursAgo": 11,
+      "showedUp": 12,
+      "hoursGiven": 48,
+      "image": "animal-shelter"
+    }
+  ]
+}
